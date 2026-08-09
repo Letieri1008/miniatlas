@@ -8,18 +8,11 @@ O objetivo deste projeto é aprender o fluxo completo de uma aplicação de IA �
 
 ## Diagrama inicial
 
-O primeiro fluxo estudado no projeto foi:
+O diagrama abaixo foi construído no Miro durante o desenvolvimento do projeto:
 
-```mermaid
-flowchart LR
-    A["Navegador<br/>Usuário faz o pedido"]
-    B["Requisição HTTP<br/>Transporta os dados"]
-    C["FastAPI<br/>Recebe e executa a função"]
-    D["JSON<br/>Organiza a resposta"]
+[![Diagrama do MiniAtlas construído no Miro](docs/diagrama-miro.jpg)](https://miro.com/app/live-embed/uXjVHzx3uIQ=/?embedMode=view_only_without_ui&moveToViewport=-7632,-2487,1255,1239&embedId=276741513199)
 
-    A --> B --> C --> D
-    D -->|Resposta HTTP| A
-```
+> Clique na imagem para abrir o quadro original no Miro.
 
 Uma forma simples de pensar nesse fluxo é compará-lo a um serviço de entrega:
 
@@ -27,20 +20,6 @@ Uma forma simples de pensar nesse fluxo é compará-lo a um serviço de entrega:
 Cliente solicita → Loja recebe → Loja prepara → Entregador transporta → Cliente recebe
 Navegador       → HTTP        → FastAPI      → JSON                  → Navegador
 ```
-
-### Quadro original no Miro
-
-<iframe width="768" height="432" src="https://miro.com/app/live-embed/uXjVHzx3uIQ=/?embedMode=view_only_without_ui&moveToViewport=-7632,-2487,1255,1239&embedId=276741513199" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
-
-[Abrir o diagrama original no Miro](https://miro.com/app/live-embed/uXjVHzx3uIQ=/?embedMode=view_only_without_ui&moveToViewport=-7632,-2487,1255,1239&embedId=276741513199)
-
-O código de incorporação fornecido para o quadro é:
-
-```html
-<iframe width="768" height="432" src="https://miro.com/app/live-embed/uXjVHzx3uIQ=/?embedMode=view_only_without_ui&moveToViewport=-7632,-2487,1255,1239&embedId=276741513199" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
-```
-
-> O GitHub remove `iframe` de arquivos README por segurança. Por isso, o fluxo também está representado acima em Mermaid e o quadro original permanece disponível pelo link do Miro. Para usar a imagem exata no GitHub, exporte o quadro como PNG, salve-o em `docs/diagrama-fluxo-http.png` e adicione `![Diagrama do projeto](docs/diagrama-fluxo-http.png)` nesta seção.
 
 ## Arquitetura atual
 
