@@ -1,0 +1,10 @@
+fastapi # cria nossa api
+uvicorn[standard] # estrutura que mantém nossa api rodando
+streamlit
+requests
+python-dotenv
+huggingface-hub
+transformers
+torch
+accelerate
+safetensors
